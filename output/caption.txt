@@ -1,9 +1,13 @@
-DAILY PRICES - Nov 28, 2026
+TOP 6 BY MARKET CAP - Nov 29, 2026
 
-BTC  $59,299  (-0.77%)
-ETH  $1,645  (-1.22%)
+BTC  $59,181  (-1.62%)
+ETH  $1,640  (-1.71%)
+USDT  $0.9994  (+0.01%)
+BNB  $551.18  (-0.87%)
+USDC  $0.9998  (+0.00%)
+XRP  $0.9371  (-1.69%)
 
 candlewikz
 Not financial advice.
 
-#btc #eth #crypto #cryptotrading #investing #hodl #cryptomarket
+#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
