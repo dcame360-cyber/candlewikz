@@ -1,9 +1,16 @@
-DAILY PRICES - Nov 29, 2026
+BIGGEST MOVERS - 24H - Nov 30, 2026
 
-BTC  $59,862  (+0.82%)
-ETH  $1,653  (+0.41%)
+Gainers:
+RAIN  +37.36%
+BTW  +33.16%
+LIT  +11.12%
+
+Losers:
+ONDO  -5.30%
+MORPHO  -4.05%
+QNT  -3.46%
 
 candlewikz
 Not financial advice.
 
-#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
+#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
