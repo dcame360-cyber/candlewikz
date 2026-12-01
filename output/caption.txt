@@ -1,7 +1,14 @@
-DAILY PRICES - Dec 01, 2026
+BIGGEST MOVERS - 24H - Dec 01, 2026
 
-BTC  $60,490  (+0.07%)
-ETH  $1,704  (+1.68%)
+Gainers:
+ZEC  +12.83%
+PUMP  +11.73%
+NEAR  +10.44%
+
+Losers:
+PIEVERSE  -16.04%
+RAIN  -8.16%
+M  -2.63%
 
 candlewikz
 Not financial advice.
