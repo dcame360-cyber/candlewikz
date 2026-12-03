@@ -1,7 +1,14 @@
-DAILY PRICES - Dec 03, 2026
+BIGGEST MOVERS - 24H - Dec 03, 2026
 
-BTC  $54,553  (-8.45%)
-ETH  $1,607  (-3.46%)
+Gainers:
+ALGO  +22.34%
+ZEC  +14.47%
+BDX  +11.74%
+
+Losers:
+ASTER  -17.45%
+LIT  -14.12%
+PUMP  -13.23%
 
 candlewikz
 Not financial advice.
