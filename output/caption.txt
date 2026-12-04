@@ -1,14 +1,8 @@
-BIGGEST MOVERS - 24H - Dec 04, 2026
+MARKET OVERVIEW - Dec 04, 2026
 
-Gainers:
-ZEC  +31.09%
-PEARL  +14.35%
-XDC  +11.20%
-
-Losers:
-M  -12.34%
-RAIN  -10.48%
-XRP  -6.99%
+Market cap  $1.77T  (-9.33%)
+BTC dominance  54.1%
+Fear & Greed  6 (Extreme Fear)
 
 candlewikz
 Not financial advice.
