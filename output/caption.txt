@@ -1,7 +1,14 @@
-DAILY PRICES - Dec 08, 2026
+BIGGEST MOVERS - 24H - Dec 08, 2026
 
-BTC  $46,788  (-1.07%)
-ETH  $1,429  (-2.98%)
+Gainers:
+M  +26.49%
+PIEVERSE  +17.85%
+MORPHO  +9.22%
+
+Losers:
+RAIN  -20.44%
+ALGO  -10.70%
+LIT  -7.26%
 
 candlewikz
 Not financial advice.
