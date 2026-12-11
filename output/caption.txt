@@ -1,8 +1,14 @@
-MARKET OVERVIEW - Dec 11, 2026
+BIGGEST MOVERS - 24H - Dec 11, 2026
 
-Market cap  $1.74T  (-5.67%)
-BTC dominance  54.1%
-Fear & Greed  5 (Extreme Fear)
+Gainers:
+BTW  +76.08%
+RAIN  +9.54%
+ALGO  +8.87%
+
+Losers:
+VVV  -13.35%
+ZRO  -8.04%
+ZEC  -8.04%
 
 candlewikz
 Not financial advice.
