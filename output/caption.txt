@@ -1,16 +1,9 @@
-BIGGEST MOVERS - 24H - Dec 11, 2026
+DAILY PRICES - Dec 12, 2026
 
-Gainers:
-BTW  +76.08%
-RAIN  +9.54%
-ALGO  +8.87%
-
-Losers:
-VVV  -13.35%
-ZRO  -8.04%
-ZEC  -8.04%
+BTC  $47,547  (+1.71%)
+ETH  $1,461  (+1.00%)
 
 candlewikz
 Not financial advice.
 
-#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
+#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
