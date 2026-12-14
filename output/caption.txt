@@ -1,8 +1,14 @@
-MARKET OVERVIEW - Dec 14, 2026
+BIGGEST MOVERS - 24H - Dec 14, 2026
 
-Market cap  $1.73T  (-5.13%)
-BTC dominance  55.0%
-Fear & Greed  6 (Extreme Fear)
+Gainers:
+PI  +10.18%
+PIEVERSE  +7.65%
+CRO  +5.10%
+
+Losers:
+KCS  -8.25%
+MNT  -7.44%
+BTW  -6.25%
 
 candlewikz
 Not financial advice.
