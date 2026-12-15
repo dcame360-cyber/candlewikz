@@ -1,16 +1,9 @@
-BIGGEST MOVERS - 24H - Dec 14, 2026
+DAILY PRICES - Dec 15, 2026
 
-Gainers:
-PI  +10.18%
-PIEVERSE  +7.65%
-CRO  +5.10%
-
-Losers:
-KCS  -8.25%
-MNT  -7.44%
-BTW  -6.25%
+BTC  $45,317  (-3.32%)
+ETH  $1,384  (-4.93%)
 
 candlewikz
 Not financial advice.
 
-#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
+#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
