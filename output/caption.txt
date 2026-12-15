@@ -1,7 +1,14 @@
-DAILY PRICES - Dec 15, 2026
+BIGGEST MOVERS - 24H - Dec 15, 2026
 
-BTC  $45,317  (-3.32%)
-ETH  $1,384  (-4.93%)
+Gainers:
+ALGO  +5.79%
+币安人生  +3.18%
+CC  +2.32%
+
+Losers:
+KCS  -22.95%
+ZEC  -14.66%
+BTW  -10.69%
 
 candlewikz
 Not financial advice.
