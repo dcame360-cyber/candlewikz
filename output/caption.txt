@@ -1,14 +1,7 @@
-BIGGEST MOVERS - 24H - Dec 17, 2026
+DAILY PRICES - Dec 17, 2026
 
-Gainers:
-BTW  +19.07%
-LIT  +10.32%
-VVV  +9.22%
-
-Losers:
-ICP  -5.45%
-M  -4.45%
-NEAR  -4.17%
+BTC  $46,177  (+8.14%)
+ETH  $1,485  (+12.36%)
 
 candlewikz
 Not financial advice.
