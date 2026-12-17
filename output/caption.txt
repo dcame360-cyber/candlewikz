@@ -1,10 +1,16 @@
-MARKET OVERVIEW - Dec 16, 2026
+BIGGEST MOVERS - 24H - Dec 17, 2026
 
-Market cap  $1.66T  (-5.29%)
-BTC dominance  53.3%
-Fear & Greed  6 (Extreme Fear)
+Gainers:
+BTW  +19.07%
+LIT  +10.32%
+VVV  +9.22%
+
+Losers:
+ICP  -5.45%
+M  -4.45%
+NEAR  -4.17%
 
 candlewikz
 Not financial advice.
 
-#btc #eth #crypto #cryptotrading #investing #hodl #cryptomarket
+#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
