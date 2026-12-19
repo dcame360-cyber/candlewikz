@@ -1,11 +1,7 @@
-TOP 6 BY MARKET CAP - Dec 19, 2026
+DAILY PRICES - Dec 19, 2026
 
-BTC  $45,719  (+2.13%)
-ETH  $1,515  (+5.58%)
-USDT  $0.9992  (+0.05%)
-USDC  $0.9996  (+0.03%)
-BNB  $442.65  (+1.75%)
-XRP  $0.7704  (+1.16%)
+BTC  $46,676  (+2.34%)
+ETH  $1,539  (+2.94%)
 
 candlewikz
 Not financial advice.
