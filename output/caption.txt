@@ -1,9 +1,16 @@
-DAILY PRICES - Dec 20, 2026
+BIGGEST MOVERS - 24H - Dec 21, 2026
 
-BTC  $46,733  (-0.18%)
-ETH  $1,548  (+0.34%)
+Gainers:
+VVV  +9.44%
+NIGHT  +6.25%
+PEARL  +4.70%
+
+Losers:
+BTW  -47.78%
+ONDO  -15.48%
+WLD  -6.78%
 
 candlewikz
 Not financial advice.
 
-#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
+#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
