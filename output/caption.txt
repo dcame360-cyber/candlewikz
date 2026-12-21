@@ -1,14 +1,8 @@
-BIGGEST MOVERS - 24H - Dec 21, 2026
+MARKET OVERVIEW - Dec 21, 2026
 
-Gainers:
-VVV  +9.44%
-NIGHT  +6.25%
-PEARL  +4.70%
-
-Losers:
-BTW  -47.78%
-ONDO  -15.48%
-WLD  -6.78%
+Market cap  $1.70T  (-4.58%)
+BTC dominance  53.0%
+Fear & Greed  14 (Extreme Fear)
 
 candlewikz
 Not financial advice.
