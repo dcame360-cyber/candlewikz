@@ -1,14 +1,7 @@
-BIGGEST MOVERS - 24H - Dec 22, 2026
+DAILY PRICES - Dec 22, 2026
 
-Gainers:
-币安人生  +11.83%
-CC  +4.89%
-PIEVERSE  +4.18%
-
-Losers:
-ONDO  -16.77%
-BTW  -15.83%
-ALGO  -9.41%
+BTC  $45,407  (+1.30%)
+ETH  $1,483  (+0.30%)
 
 candlewikz
 Not financial advice.
