@@ -1,11 +1,8 @@
-TOP 6 BY MARKET CAP - Dec 23, 2026
+MARKET OVERVIEW - Dec 23, 2026
 
-BTC  $47,477  (+5.41%)
-ETH  $1,529  (+2.89%)
-USDT  $0.9991  (-0.02%)
-USDC  $0.9995  (-0.02%)
-BNB  $456.83  (+3.65%)
-XRP  $0.7702  (+2.22%)
+Market cap  $1.76T  (+0.07%)
+BTC dominance  53.8%
+Fear & Greed  10 (Extreme Fear)
 
 candlewikz
 Not financial advice.
