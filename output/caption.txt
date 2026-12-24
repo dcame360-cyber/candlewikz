@@ -1,14 +1,7 @@
-BIGGEST MOVERS - 24H - Dec 24, 2026
+DAILY PRICES - Dec 24, 2026
 
-Gainers:
-VVV  +11.79%
-PUMP  +8.10%
-BTW  +5.48%
-
-Losers:
-CC  -7.77%
-ZEC  -6.94%
-NIGHT  -6.09%
+BTC  $48,441  (+2.92%)
+ETH  $1,537  (+1.42%)
 
 candlewikz
 Not financial advice.
