@@ -1,14 +1,8 @@
-BIGGEST MOVERS - 24H - Dec 25, 2026
+MARKET OVERVIEW - Dec 25, 2026
 
-Gainers:
-STRK  +20.67%
-PUMP  +16.44%
-ZEC  +14.91%
-
-Losers:
-BTW  -15.18%
-PIEVERSE  -3.66%
-SKY  -2.71%
+Market cap  $1.82T  (-1.59%)
+BTC dominance  54.4%
+Fear & Greed  15 (Extreme Fear)
 
 candlewikz
 Not financial advice.
