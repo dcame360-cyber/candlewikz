@@ -1,9 +1,16 @@
-DAILY PRICES - Dec 24, 2026
+BIGGEST MOVERS - 24H - Dec 25, 2026
 
-BTC  $48,441  (+2.92%)
-ETH  $1,537  (+1.42%)
+Gainers:
+STRK  +20.67%
+PUMP  +16.44%
+ZEC  +14.91%
+
+Losers:
+BTW  -15.18%
+PIEVERSE  -3.66%
+SKY  -2.71%
 
 candlewikz
 Not financial advice.
 
-#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
+#btc #eth #crypto #cryptotrading #investing #hodl #cryptomarket
