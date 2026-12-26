@@ -1,10 +1,13 @@
-MARKET OVERVIEW - Dec 25, 2026
+TOP 6 BY MARKET CAP - Dec 26, 2026
 
-Market cap  $1.82T  (-1.59%)
-BTC dominance  54.4%
-Fear & Greed  15 (Extreme Fear)
+BTC  $49,890  (+1.24%)
+ETH  $1,587  (+1.80%)
+USDT  $0.9995  (-0.01%)
+USDC  $0.9998  (+0.00%)
+BNB  $467.11  (+0.90%)
+XRP  $0.8185  (+0.91%)
 
 candlewikz
 Not financial advice.
 
-#btc #eth #crypto #cryptotrading #investing #hodl #cryptomarket
+#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
