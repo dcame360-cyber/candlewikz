@@ -1,14 +1,7 @@
-BIGGEST MOVERS - 24H - Dec 29, 2026
+DAILY PRICES - Dec 29, 2026
 
-Gainers:
-VVV  +15.15%
-BTW  +9.28%
-PUMP  +8.53%
-
-Losers:
-币安人生  -5.81%
-LTC  -4.37%
-STRK  -4.12%
+BTC  $47,919  (-1.29%)
+ETH  $1,534  (-1.07%)
 
 candlewikz
 Not financial advice.
