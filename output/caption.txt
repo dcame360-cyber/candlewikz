@@ -1,9 +1,13 @@
-DAILY PRICES - Dec 29, 2026
+TOP 6 BY MARKET CAP - Dec 30, 2026
 
-BTC  $47,919  (-1.29%)
-ETH  $1,534  (-1.07%)
+BTC  $48,290  (-1.48%)
+ETH  $1,544  (-1.91%)
+USDT  $0.9992  (+0.01%)
+USDC  $0.9997  (+0.01%)
+BNB  $457.75  (-0.86%)
+XRP  $0.7520  (-2.40%)
 
 candlewikz
 Not financial advice.
 
-#bitcoin #ethereum #crypto #btc #eth #cryptonews #blockchain
+#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
