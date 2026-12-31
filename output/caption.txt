@@ -1,14 +1,7 @@
-BIGGEST MOVERS - 24H - Dec 31, 2026
+DAILY PRICES - Dec 31, 2026
 
-Gainers:
-STRK  +24.33%
-LIT  +14.97%
-ZEC  +14.31%
-
-Losers:
-TAO  -11.79%
-PIEVERSE  -9.17%
-XDC  -2.35%
+BTC  $49,232  (+2.02%)
+ETH  $1,586  (+1.75%)
 
 candlewikz
 Not financial advice.
