@@ -1,11 +1,7 @@
-TOP 6 BY MARKET CAP - Jan 02, 2027
+DAILY PRICES - Jan 02, 2027
 
-BTC  $47,181  (-3.98%)
-ETH  $1,548  (-2.40%)
-USDT  $0.9992  (+0.01%)
-USDC  $0.9997  (-0.00%)
-BNB  $448.38  (-3.01%)
-XRP  $0.7216  (-2.26%)
+BTC  $47,393  (-3.27%)
+ETH  $1,508  (-6.55%)
 
 candlewikz
 Not financial advice.
