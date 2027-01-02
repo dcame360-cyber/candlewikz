@@ -1,10 +1,13 @@
-MARKET OVERVIEW - Jan 01, 2027
+TOP 6 BY MARKET CAP - Jan 02, 2027
 
-Market cap  $1.81T  (-2.91%)
-BTC dominance  54.1%
-Fear & Greed  19 (Extreme Fear)
+BTC  $47,181  (-3.98%)
+ETH  $1,548  (-2.40%)
+USDT  $0.9992  (+0.01%)
+USDC  $0.9997  (-0.00%)
+BNB  $448.38  (-3.01%)
+XRP  $0.7216  (-2.26%)
 
 candlewikz
 Not financial advice.
 
-#crypto #cryptocurrency #bitcoin #ethereum #altcoins #defi #web3
+#btc #eth #crypto #cryptotrading #investing #hodl #cryptomarket
